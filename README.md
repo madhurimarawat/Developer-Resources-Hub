@@ -869,6 +869,63 @@ No setup needed—just upload your file and convert:
 
 **💡 Useful Feature:** You can use Jekyll to directly serve your repository's README as your GitHub Pages homepage using the appropriate configuration, without creating a separate `index.html` file.
 
+### 🚀 Publishing Your Website Using GitHub Pages
+
+GitHub Pages allows you to host your repository as a free website directly through GitHub.
+
+### ⚙️ Step 1: Enable GitHub Pages
+
+1. Open your GitHub repository.
+2. Navigate to **Settings**.
+3. From the left sidebar, select **Pages** under the Code and automation section.
+4. Under **Build and deployment**, locate the **Source** option.
+5. Select **Deploy from a branch**.
+6. Under **Branch**, select:
+   - Branch: `main`
+   - Folder: `/ (root)`
+7. Click **Save**.
+
+GitHub will automatically start building and deploying your website.
+
+> [!NOTE]
+> GitHub Pages can publish a basic website without `_config.yml`. Use `index.md` or `index.html` as the homepage; `_config.yml` is optional for advanced Jekyll customization.
+
+A `README.md` file in your repository is sufficient for GitHub Pages to publish a basic website. You do not necessarily need to create a separate `index.md`, `index.html`, or `_config.yml` file.
+
+- **`README.md`:** GitHub Pages can use your repository's README content as the homepage when configured appropriately.
+- **`index.md` or `index.html`:** Optional alternatives if you prefer to create a dedicated website homepage with your own content and structure.
+- **`_config.yml`:** Optional configuration file used for advanced customization, such as selecting a Jekyll theme, setting site information, configuring plugins, and managing other build settings.
+
+For a normal repository, you can get started with GitHub Pages without manually creating a Jekyll configuration file.
+
+### 🌐 Step 2: Access Your GitHub Pages Website
+
+After successful deployment, GitHub will generate a website URL for your repository.
+
+### 🌐 Example: Developer Resources Hub
+
+For example, consider the **Developer Resources Hub** repository:
+
+- **Repository:** [https://github.com/madhurimarawat/Developer-Resources-Hub](https://github.com/madhurimarawat/Developer-Resources-Hub)
+- **Live Website:** [https://madhurimarawat.github.io/Developer-Resources-Hub/](https://madhurimarawat.github.io/Developer-Resources-Hub/)
+
+After configuring GitHub Pages:
+
+1. Go to **Settings → Pages**.
+2. Select **Deploy from a branch**.
+3. Choose `main` and `/ (root)`.
+4. Click **Save**.
+5. Wait for GitHub Pages to build and publish your website.
+
+To display the website link on your repository homepage:
+
+1. Go to your repository's **About** section.
+2. Click the **⚙️ Gear icon**.
+3. Enter your website URL in the **Website** field.
+4. Click **Save changes**.
+
+Your live website link will now appear in the repository's About section.
+
 ### ⚙️ Jekyll Configuration
 
 You can configure your GitHub Pages website using the `_config.yml` file.

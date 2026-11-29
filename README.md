@@ -56,7 +56,6 @@ It also covers all the little-to-big annoyances you might face, like not being a
   
 <h3>🧭 Explore Developer Resources</h3>
 
-
 <table>
   <tr>
     <td align="center" width="120">
@@ -148,6 +147,12 @@ It also covers all the little-to-big annoyances you might face, like not being a
       </a>
     </td>
     <td align="center">
+      <a href="#-github-year-in-review">
+        <img src="https://raw.githubusercontent.com/madhurimarawat/Badger-Icons/main/assets/open_source/github/concept-logo-2-transparent.webp" width="45" height="45" alt="GitHub Year in Review">
+        <br>📊 GitHub Year Review
+      </a>
+    </td>
+    <td align="center">
       <a href="#go-programming">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="45" height="45" alt="Go">
         <br>🧩 Go
@@ -165,20 +170,20 @@ It also covers all the little-to-big annoyances you might face, like not being a
         <br>🧾 HTML to PDF
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="#iot-resources">
         <img src="https://cdn-icons-png.flaticon.com/512/1087/1087840.png" width="45" height="45" alt="IoT">
         <br>📡 IoT
       </a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
-  <a href="#jekyll">
-    <img src="https://avatars.githubusercontent.com/u/3083652?s=200&v=4" width="45" height="45" alt="Jekyll">
-    <br>💎 Jekyll
-  </a>
-</td>
+      <a href="#jekyll">
+        <img src="https://avatars.githubusercontent.com/u/3083652?s=200&v=4" width="45" height="45" alt="Jekyll">
+        <br>💎 Jekyll
+      </a>
+    </td>
     <td align="center">
       <a href="#kotlin-programming">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="45" height="45" alt="Kotlin">
@@ -203,15 +208,15 @@ It also covers all the little-to-big annoyances you might face, like not being a
         <br>📝 Markdown
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="#-my-curated-github-stars-collections">
         <img src="https://www.iconpacks.net/icons/2/free-shining-star-icon-2776-thumb.png" width="45" height="45" alt="GitHub Stars">
         <br>🌟 My GitHub Stars
       </a>
     </td>
-  </tr>
-  <tr>
-     <td align="center">
+    <td align="center">
       <a href="#recommended-apps">
         <img src="https://cdn-icons-png.flaticon.com/512/906/906334.png" width="45" height="45" alt="Notes and Apps">
         <br>📱 Notes & Apps
@@ -241,15 +246,15 @@ It also covers all the little-to-big annoyances you might face, like not being a
         <br>🐍 Python
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="#rust-programming">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="45" height="45" alt="Rust">
         <br>🦀 Rust
       </a>
     </td>
-  </tr>
-  <tr>
-       <td align="center">
+    <td align="center">
       <a href="#sas-programming">
         <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png" width="45" height="45" alt="SAS">
         <br>📊 SAS
@@ -307,6 +312,7 @@ It also covers all the little-to-big annoyances you might face, like not being a
   - [🎨 Frontend](#frontend)
     - [✨ CSS Resources](#css-resources)
   - [📓 Notes](#notes)
+- [📊 GitHub Year in Review](#-github-year-in-review)
 - [🧩 Go Programming](#go-programming)
 - [🧾 Graphic Designing](#graphic-designing)
 - [🧾 HTML to PDF Conversion](#-html-to-pdf-conversion)
@@ -574,14 +580,14 @@ Discover useful developer utilities, productivity tools, starter kits, learning 
 
 Looking for APIs and useful resources for your next project? Explore curated directories of free and public APIs, developer tools, learning materials, and mock API services. These collections can help you discover resources, experiment with integrations, and accelerate development.
 
-- **🌐 [AI i18n – GitHub](https://github.com/xnx3/translate)**: An AI-powered internationalization (i18n) solution that enables automatic HTML translation with just two lines of JavaScript. No page modifications, language configuration files, or API keys required. SEO-friendly and easy to integrate.
+- **🌐 [AI i18n - GitHub](https://github.com/xnx3/translate)**: An AI-powered internationalization (i18n) solution that enables automatic HTML translation with just two lines of JavaScript. No page modifications, language configuration files, or API keys required. SEO-friendly and easy to integrate.
 - **🌊 [AquaScript](https://aquascript.xyz/)**: Create mock JSON APIs for development and testing. Useful when you need sample data or API responses without setting up a backend.
-- **🔗 [Free APIs – GitHub](https://free-apis.github.io/#/)**: A collection of free APIs that developers can explore and use while learning, building projects, or testing integrations.
-- **📖 [Free Developer Resources – GitHub](https://github.com/codu-code/free-developer-resources)**: A comprehensive collection of free resources for web developers, covering accessibility, APIs, blogs, books, courses, CSS, design, databases, developer tools, coding practice, and learning resources.
+- **🔗 [Free APIs - GitHub](https://free-apis.github.io/#/)**: A collection of free APIs that developers can explore and use while learning, building projects, or testing integrations.
+- **📖 [Free Developer Resources - GitHub](https://github.com/codu-code/free-developer-resources)**: A comprehensive collection of free resources for web developers, covering accessibility, APIs, blogs, books, courses, CSS, design, databases, developer tools, coding practice, and learning resources.
 - **🔌 [Public API Lists](https://github.com/public-api-lists/public-api-lists)**: A curated collection of free public APIs across multiple categories, searchable and community-maintained, with a free JSON API.
   - **🌐 [Public API Lists Website](https://public-api-lists.github.io/public-api-lists/)**: Browse and search a categorized collection of free public APIs through an easy-to-use website.
-- **📚 [Public APIs – publicapis.dev](https://publicapis.dev/)**: Browse and search APIs across various categories to find services that fit your project requirements.
-- **🌐 [Public APIs – publicapis.io](https://publicapis.io/)**: Find public APIs from different categories for use in personal projects, application development, and experiments.
+- **📚 [Public APIs - publicapis.dev](https://publicapis.dev/)**: Browse and search APIs across various categories to find services that fit your project requirements.
+- **🌐 [Public APIs - publicapis.io](https://publicapis.io/)**: Find public APIs from different categories for use in personal projects, application development, and experiments.
 
 ### 🧾 Cheatsheets & Quick References
 
@@ -597,29 +603,29 @@ Boost your productivity with ready-to-use command references:
 
 Explore cloud computing concepts and resources for understanding AWS services, setting up virtual machines and S3, and simulating cloud environments locally using LocalStack.
 
-- **☁️ [Cloud Computing – GitHub Repository](https://github.com/madhurimarawat/Cloud-Computing)**: Learn how to set up and experiment with AWS services, including virtual machines and S3, using LocalStack for local cloud development and testing.
-- **📚 [Cloud Computing Tutorial Series – DEV Community](https://dev.to/madhurima_rawat/series/31049)**: Follow a hands-on tutorial series covering cloud computing concepts and practical implementations of AWS services using LocalStack.
+- **☁️ [Cloud Computing - GitHub Repository](https://github.com/madhurimarawat/Cloud-Computing)**: Learn how to set up and experiment with AWS services, including virtual machines and S3, using LocalStack for local cloud development and testing.
+- **📚 [Cloud Computing Tutorial Series - DEV Community](https://dev.to/madhurima_rawat/series/31049)**: Follow a hands-on tutorial series covering cloud computing concepts and practical implementations of AWS services using LocalStack.
 
 ### ✂️ Code Optimization & Refactoring
 
 Explore techniques and resources for improving code quality, simplifying complex implementations, automating refactoring, and creating modular, maintainable code.
 
-- **🐍 [A Simple Guide to Writing Modular Python Code – Derek Armstrong](https://derekarmstrong.dev/blog/a-practical-guide-to-writing-modular-python-code/)**: A beginner-friendly guide to writing modular Python code, explaining how to structure programs into reusable functions and components for better readability, maintainability, and scalability.
-- **🤖 [From 2500+ to 10+ Lines: Automated Modular Code Refactor – DEV Community](https://dev.to/madhurima_rawat/from-2500-to-10-lines-automated-modular-code-refactor-803)**: Discover an automated approach to transforming a large codebase into a more concise, modular, and maintainable implementation.
-- **🧩 [Modular Code – Quality Assurance of Code for Analysis and Research](https://best-practice-and-impact.github.io/qa-of-code-guidance/modular_code.html)**: A practical guide to writing modular code, covering best practices for organizing code into reusable, maintainable components and improving code quality for analysis and research.
+- **🐍 [A Simple Guide to Writing Modular Python Code - Derek Armstrong](https://derekarmstrong.dev/blog/a-practical-guide-to-writing-modular-python-code/)**: A beginner-friendly guide to writing modular Python code, explaining how to structure programs into reusable functions and components for better readability, maintainability, and scalability.
+- **🤖 [From 2500+ to 10+ Lines: Automated Modular Code Refactor - DEV Community](https://dev.to/madhurima_rawat/from-2500-to-10-lines-automated-modular-code-refactor-803)**: Discover an automated approach to transforming a large codebase into a more concise, modular, and maintainable implementation.
+- **🧩 [Modular Code - Quality Assurance of Code for Analysis and Research](https://best-practice-and-impact.github.io/qa-of-code-guidance/modular_code.html)**: A practical guide to writing modular code, covering best practices for organizing code into reusable, maintainable components and improving code quality for analysis and research.
 
 ### 🗺️ Developer Roadmaps & Learning Paths
 
 Explore structured learning paths, interactive roadmaps, and curated guides to help developers build skills, understand essential technologies, and navigate their learning journeys.
 
 1. **📚 [Beginner's Guide to Projects & Development](https://gist.github.com/madhurimarawat/7a1c391a2959dff89997709e09516698)**: A practical guide to getting started with projects, organizing your work, showcasing your projects, and building your GitHub and LinkedIn presence.
-2. **👨‍💻 [CodeChef – All Roadmaps](https://www.codechef.com/roadmaps)**: Explore programming and computer science roadmaps designed to guide learners through important concepts and skills.
-3. **🐙 [Developer Roadmap – GitHub Repository](https://github.com/nilbuild/developer-roadmap)**: An open-source collection of interactive roadmaps, guides, and educational content designed to help developers grow their skills and careers.
-4. **🛣️ [Developer Roadmaps – Get Started](https://roadmap.sh/get-started)**: Discover structured learning paths and guidance to help you choose what to learn and how to begin your developer journey.
-5. **🗂️ [File Extensions – Interactive Guide](https://gist.github.com/madhurimarawat/f30f48d700a45f397b55f64adf841536)**: An interactive reference explaining file extensions across documents, spreadsheets, programming languages, notebooks, databases, media, archives, and more.
-   - **📄 [File Extensions – PDF Guide](https://media.licdn.com/dms/document/media/v2/D4D1FAQH7XZW9PUxSCw/feedshare-document-url-metadata-scrapper-pdf/B4DZTl7zDIHAA0-/0/1739024477966?e=1796194800&v=beta&t=ZPnjBMD2qyc2gHtw4kMRfR8D5NmqVKW7jidOTA_8g14)**: Access the downloadable PDF reference covering different file extensions.
-6. **🐍 [Python for Data Science – Beginner's Roadmap](https://gist.github.com/madhurimarawat/bf23bb231f0214eb00cdd6884bb6ba31)**: A beginner-friendly learning path covering Python fundamentals, environment setup, Jupyter Notebook, data cleaning, visualization, datasets, and Streamlit deployment.
-7. **🌐 [roadmap.sh – Developer Roadmaps](https://roadmap.sh/)**: Explore interactive roadmaps, guides, and learning resources covering frontend, backend, DevOps, AI, computer science, and many other development fields.
+2. **👨‍💻 [CodeChef - All Roadmaps](https://www.codechef.com/roadmaps)**: Explore programming and computer science roadmaps designed to guide learners through important concepts and skills.
+3. **🐙 [Developer Roadmap - GitHub Repository](https://github.com/nilbuild/developer-roadmap)**: An open-source collection of interactive roadmaps, guides, and educational content designed to help developers grow their skills and careers.
+4. **🛣️ [Developer Roadmaps - Get Started](https://roadmap.sh/get-started)**: Discover structured learning paths and guidance to help you choose what to learn and how to begin your developer journey.
+5. **🗂️ [File Extensions - Interactive Guide](https://gist.github.com/madhurimarawat/f30f48d700a45f397b55f64adf841536)**: An interactive reference explaining file extensions across documents, spreadsheets, programming languages, notebooks, databases, media, archives, and more.
+   - **📄 [File Extensions - PDF Guide](https://media.licdn.com/dms/document/media/v2/D4D1FAQH7XZW9PUxSCw/feedshare-document-url-metadata-scrapper-pdf/B4DZTl7zDIHAA0-/0/1739024477966?e=1796194800&v=beta&t=ZPnjBMD2qyc2gHtw4kMRfR8D5NmqVKW7jidOTA_8g14)**: Access the downloadable PDF reference covering different file extensions.
+6. **🐍 [Python for Data Science - Beginner's Roadmap](https://gist.github.com/madhurimarawat/bf23bb231f0214eb00cdd6884bb6ba31)**: A beginner-friendly learning path covering Python fundamentals, environment setup, Jupyter Notebook, data cleaning, visualization, datasets, and Streamlit deployment.
+7. **🌐 [roadmap.sh - Developer Roadmaps](https://roadmap.sh/)**: Explore interactive roadmaps, guides, and learning resources covering frontend, backend, DevOps, AI, computer science, and many other development fields.
 
 ### 💻 Developer Tools
 
@@ -642,14 +648,14 @@ Run into an error you can't figure out? These resources help you look up error c
 
 - **🤖 [CheckMyError](https://checkmyerror.com/)**: Look up errors from Windows, iPhone, Android, Xbox, PlayStation, browsers, and other platforms. Its guides explain common causes and suggest troubleshooting steps.
 - **📖 [Error Atlas](https://www.erroratlas.net/)**: Find documented errors from development tools, programming languages, frameworks, operating systems, and cloud platforms such as AWS, Azure, and Docker.
-- **🐍 [Python – Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html)**: Refer to the official Python tutorial to understand syntax errors, exceptions, common error types, and how to handle them in your code.
+- **🐍 [Python - Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html)**: Refer to the official Python tutorial to understand syntax errors, exceptions, common error types, and how to handle them in your code.
 - **🔍 [That Error Message](https://thaterrormessage.com/)**: A troubleshooting forum where users share and discuss error messages, including Windows update problems, application errors, and gaming-related issues.
 
 ### ⚖️ Technology Comparison Directory
 
 Choosing between two technologies can be tricky, especially when they offer similar features. These platforms provide comparisons of frameworks, developer tools, cloud services, software, and other technologies to help you understand their differences before making a choice.
 
-- **🔄 [TechList – Technology Comparisons](https://techlist.ai/tools/compare)**: Compare popular technologies such as React and Vue, Next.js and Nuxt, AWS and Cloudflare, Vercel and Netlify, and Tailwind CSS and Bootstrap.
+- **🔄 [TechList - Technology Comparisons](https://techlist.ai/tools/compare)**: Compare popular technologies such as React and Vue, Next.js and Nuxt, AWS and Cloudflare, Vercel and Netlify, and Tailwind CSS and Bootstrap.
 - **📊 [The Tech Compare](https://thetechcompare.com/)**: Compare smartphones and online services through product information, specifications, and detailed benchmarks.
 
 ---
@@ -760,6 +766,34 @@ Choosing between two technologies can be tricky, especially when they offer simi
 ### 📓 Notes
 
 - **[📄 Full Stack Introduction.pdf](Full%20Stack%20Development/Notes/Full%20Stack%20Introduction.pdf)**: Introductory overview of full stack development and its components.
+
+---
+
+<a id="-github-year-in-review"></a>
+## 📊 GitHub Year in Review
+
+Explore your GitHub activity through interactive yearly summaries, contribution analytics, coding streaks, achievements, and creative visualizations. These tools transform your contributions into engaging year-in-review experiences that you can explore and share.
+
+1. **🌟 [GitHub Wrapped - GitShine](https://gitshine.com/wrapped)**
+   - View yearly GitHub statistics, contribution streaks, top repositories, programming languages, and achievements.
+   - Customize animated GitHub profile cards with different layouts, themes, and display options.
+   - Add your yearly statistics and contribution cards directly to your GitHub profile README.
+   - 💡 **Tip:** [View Madhurima Rawat's 2026 GitHub Wrapped](https://gitshine.com/wrapped/madhurimarawat) | [GitHub Stats Card](https://gitshine.com/card/madhurimarawat?theme=tokyonight)
+
+2. **🏙️ [GitHub Unwrapped - Your Year in Code](https://www.unwrapped.live/)**
+   - Transform your daily GitHub contributions into an interactive city where each building represents a day of coding activity.
+   - Explore contribution levels through different building sizes, from houses to skyscrapers.
+   - Discover coding streaks, your biggest contribution days, and yearly activity through an immersive city visualization.
+   - 💡 **Tip:** [View Madhurima Rawat's 2026 GitHub Unwrapped](https://www.unwrapped.live/madhurimarawat/2026) | [Explore the Interactive City](https://www.unwrapped.live/madhurimarawat/2026?view=city)
+
+3. **🟩 [Green Wall - GitHub Year in Review](https://green-wall.vercel.app/en/year)**
+   - Explore yearly GitHub contribution data with detailed analytics and annual reports.
+   - Visualize your contribution history and coding consistency throughout the year.
+   - Generate an AI-powered personalized annual summary of your GitHub activity.
+   - 💡 **Tip:** [View Madhurima Rawat's 2026 Green Wall](https://green-wall.vercel.app/en/year/2026/madhurimarawat) and try its AI Year in Review feature.
+
+> [!NOTE]
+> All three platforms let you explore yearly GitHub activity for different years.
 
 ---
 
@@ -1174,15 +1208,15 @@ Discover free and open-source alternatives to popular paid software, SaaS platfo
 
 Explore curated GitHub repositories documenting free, open-source, and free-tier alternatives to popular commercial software. Discover categorized resources, licensing details, project comparisons, and community-maintained tool collections.
 
-- **🌟 [Awesome Open Source Alternatives – GitHub](https://github.com/Anil-matcha/awesome-open-source-saas-alternatives)**: Explore open-source alternatives to paid SaaS applications such as Notion, Slack, Auth0, and Vercel, with licensing information and GitHub stars.
+- **🌟 [Awesome Open Source Alternatives - GitHub](https://github.com/Anil-matcha/awesome-open-source-saas-alternatives)**: Explore open-source alternatives to paid SaaS applications such as Notion, Slack, Auth0, and Vercel, with licensing information and GitHub stars.
 
-- **💻 [Awesome Open Source Alternatives – GitHub](https://github.com/onmyway133/awesome-open-source-alternatives)**: Discover a curated collection of open-source alternatives to popular SaaS products across backend infrastructure, developer tools, AI, analytics, communication, productivity, files, media, marketing, and business categories.
+- **💻 [Awesome Open Source Alternatives - GitHub](https://github.com/onmyway133/awesome-open-source-alternatives)**: Discover a curated collection of open-source alternatives to popular SaaS products across backend infrastructure, developer tools, AI, analytics, communication, productivity, files, media, marketing, and business categories.
   - **🌐 [Visit On My Way](https://onmyway133.com/)**: Explore the website of the developer behind the repository and discover additional development resources.
 
-- **🛠️ [Awesome Tools – GitHub](https://github.com/kritagyadubey/awesome-tools)**: Browse a curated directory of 1,026 free, open-source, and free-tier tools across multiple categories, featuring a searchable static web application.
+- **🛠️ [Awesome Tools - GitHub](https://github.com/kritagyadubey/awesome-tools)**: Browse a curated directory of 1,026 free, open-source, and free-tier tools across multiple categories, featuring a searchable static web application.
   - **🌐 [Visit Awesome Tools](https://kritagyadubey.github.io/awesome-tools/)**: Explore the searchable online directory of free and open-source tools.
 
-- **🔎 [Open Source Alternatives – MuAPI](https://muapi.ai/open-source/alternatives)**: Discover open-source alternatives to popular software and services through a dedicated online directory.
+- **🔎 [Open Source Alternatives - MuAPI](https://muapi.ai/open-source/alternatives)**: Discover open-source alternatives to popular software and services through a dedicated online directory.
 
 ### 🌐 Websites and Online Directories
 
@@ -1225,11 +1259,11 @@ Explore dedicated online platforms that help you discover, compare, and choose f
 
 Explore creative project ideas, practical development challenges, and portfolio inspiration for developers at every skill level. Discover beginner-friendly projects, software development concepts, UI/UX ideas, and opportunities to contribute to open-source projects.
 
-- **💡 [Creative Project Ideas & Inspiration – GitHub Gist](https://gist.github.com/madhurimarawat/98294b842b05aaae00c82ac9335f1b9e)**: A curated collection of unique, creative, and placement-worthy AI, ML, and Full Stack project ideas. Includes GitHub-linked projects and original concepts to inspire developers. Pick, build, customize, and contribute your own implementations.
-- **🔥 [200 Project Ideas from Beginner to Advanced – DEV Community](https://dev.to/kishansheth/200-project-ideas-from-beginner-to-advanced-with-open-source-contributions-3g6a)**: Explore 200 project ideas across different difficulty levels, including opportunities to gain practical experience and contribute to open-source projects.
-- **🎨 [12 Unique UI/UX Project Ideas – GUVI](https://www.guvi.in/blog/most-unique-ui-ux-project-ideas/)**: Find creative UI/UX design project ideas to improve your design skills and build an impressive portfolio.
-- **🌟 [Stand Out: Creative Portfolio Concepts for Developers – DEV Community](https://dev.to/madhurima_rawat/stand-out-creative-portfolio-concepts-for-developers-b6g)**: Explore creative portfolio concepts and presentation ideas to showcase your skills, projects, and developer identity.
-- **💻 [Top 50 Software Development Project Ideas – GeeksforGeeks](https://www.geeksforgeeks.org/software-engineering/top-software-development-project-ideas/)**: Discover beginner-friendly software development project ideas to practice programming and strengthen your problem-solving skills.
+- **💡 [Creative Project Ideas & Inspiration - GitHub Gist](https://gist.github.com/madhurimarawat/98294b842b05aaae00c82ac9335f1b9e)**: A curated collection of unique, creative, and placement-worthy AI, ML, and Full Stack project ideas. Includes GitHub-linked projects and original concepts to inspire developers. Pick, build, customize, and contribute your own implementations.
+- **🔥 [200 Project Ideas from Beginner to Advanced - DEV Community](https://dev.to/kishansheth/200-project-ideas-from-beginner-to-advanced-with-open-source-contributions-3g6a)**: Explore 200 project ideas across different difficulty levels, including opportunities to gain practical experience and contribute to open-source projects.
+- **🎨 [12 Unique UI/UX Project Ideas - GUVI](https://www.guvi.in/blog/most-unique-ui-ux-project-ideas/)**: Find creative UI/UX design project ideas to improve your design skills and build an impressive portfolio.
+- **🌟 [Stand Out: Creative Portfolio Concepts for Developers - DEV Community](https://dev.to/madhurima_rawat/stand-out-creative-portfolio-concepts-for-developers-b6g)**: Explore creative portfolio concepts and presentation ideas to showcase your skills, projects, and developer identity.
+- **💻 [Top 50 Software Development Project Ideas - GeeksforGeeks](https://www.geeksforgeeks.org/software-engineering/top-software-development-project-ideas/)**: Discover beginner-friendly software development project ideas to practice programming and strengthen your problem-solving skills.
 
 ---
 
@@ -1259,7 +1293,7 @@ Explore creative project ideas, practical development challenges, and portfolio 
 
 ### 🗺️ Python Learning Roadmap
 
-- **🐍 [Python for Data Science – Beginner's Roadmap](https://gist.github.com/madhurimarawat/bf23bb231f0214eb00cdd6884bb6ba31)**: A structured beginner-friendly learning path covering Python fundamentals, environment setup, Jupyter Notebook, Google Colab, data cleaning, data visualization, datasets, practical exercises, and Streamlit deployment.
+- **🐍 [Python for Data Science - Beginner's Roadmap](https://gist.github.com/madhurimarawat/bf23bb231f0214eb00cdd6884bb6ba31)**: A structured beginner-friendly learning path covering Python fundamentals, environment setup, Jupyter Notebook, Google Colab, data cleaning, data visualization, datasets, practical exercises, and Streamlit deployment.
 
 ---
 
@@ -1387,8 +1421,8 @@ Create clean, professional resumes quickly using these helpful tools and templat
 Make your text stand out with stylish fonts, Unicode designs, bold formatting, and clean text for LinkedIn, Instagram, and other social media platforms:
 
 - **🌈 [CoolFonts](https://coolfonts.cool/#generator)**: Explore a variety of creative fonts, decorative text, and emoji-based styles to make your posts more expressive.
-- **𝗕 [LingoJam – Bold Text Generator](https://lingojam.com/BoldTextGenerator)**: Quickly convert regular text into bold Unicode styles for headings, highlights, and emphasis in social media posts.
-- **🧹 [MiniWebTool – Text Formatter](https://miniwebtool.com/text-formatter/)**: A simple tool for cleaning up text by removing extra spaces and blank lines, trimming lines, and converting text into different cases (UPPERCASE, lowercase, Title Case, and Sentence case).
+- **𝗕 [LingoJam - Bold Text Generator](https://lingojam.com/BoldTextGenerator)**: Quickly convert regular text into bold Unicode styles for headings, highlights, and emphasis in social media posts.
+- **🧹 [MiniWebTool - Text Formatter](https://miniwebtool.com/text-formatter/)**: A simple tool for cleaning up text by removing extra spaces and blank lines, trimming lines, and converting text into different cases (UPPERCASE, lowercase, Title Case, and Sentence case).
 - **✍️ [TextConverter](https://www.textconverter.net/)**: A handy collection of stylish fonts, text designs, and formatting options for creative text customization.
 - **🎨 [YayText](https://yaytext.com/)**: A fantastic collection of fonts, text styles, and creative designs. Features a convenient side dropdown to explore different styles and a clipboard history to revisit previously copied text.
 

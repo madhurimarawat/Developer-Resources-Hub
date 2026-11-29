@@ -943,20 +943,13 @@ For example, consider the **Developer Resources Hub** repository:
 - **Repository:** [https://github.com/madhurimarawat/Developer-Resources-Hub](https://github.com/madhurimarawat/Developer-Resources-Hub)
 - **Live Website:** [https://madhurimarawat.github.io/Developer-Resources-Hub/](https://madhurimarawat.github.io/Developer-Resources-Hub/)
 
-After configuring GitHub Pages:
-
-1. Go to **Settings → Pages**.
-2. Select **Deploy from a branch**.
-3. Choose `main` and `/ (root)`.
-4. Click **Save**.
-5. Wait for GitHub Pages to build and publish your website.
-
 To display the website link on your repository homepage:
 
 1. Go to your repository's **About** section.
 2. Click the **⚙️ Gear icon**.
 3. Enter your website URL in the **Website** field.
-4. Click **Save changes**.
+4. You can also select the **Use your GitHub Pages website** checkbox to automatically add your GitHub Pages website URL.
+5. Click **Save changes**.
 
 Your live website link will now appear in the repository's About section.
 
@@ -1094,6 +1087,8 @@ GitHub Pages supports several Jekyll themes out of the box.
 
 ### 🔗 Project Link
 
+- [**📖 5 Awesome Kotlin Projects: People Even Write Games In Kotlin!**](https://tomaszs2.medium.com/5-awesome-kotlin-projects-people-even-write-games-in-kotlin-5c218211cf51): Article showcasing five interesting Kotlin projects, including game development and other practical applications.
+- [**💻 10+ Best Open Source Projects Using Kotlin in 2026**](https://openalternative.co/stacks/kotlin): Collection of open-source projects built using Kotlin, offering inspiration and examples for exploring real-world Kotlin development.
 - **[📺 Simple Kotlin App | Android Studio | 2024](https://www.youtube.com/watch?v=XLt_moCoauw)**: Tutorial for building a simple Kotlin Android app using Android Studio.
 
 ---

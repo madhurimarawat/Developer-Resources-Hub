@@ -1378,6 +1378,7 @@ Convert, scan, edit, organize, and manage PDFs with these handy tools:
 - **📑 [Adobe Acrobat Online](https://www.adobe.com/acrobat/online.html)**: Convert PDFs to and from other formats, compress files, organize pages, and fill or sign documents.
 - **📷 [Adobe Scan Play Store App](https://adobescan.app.link/LYfBUdFMlY)**: Scan documents and convert them into clean, shareable PDFs easily.
 - **🔗 [iLovePDF](https://www.ilovepdf.com/)**: Merge, split, compress, convert, rotate, and protect PDF files with a broad collection of online tools.
+- **📄 [PDF Fan](https://pdf.fan/)**: Merge and split PDFs, insert or reorder pages, compress files, and convert documents. The page organizer runs in the browser.
 - **📚 [PDFgear](https://www.pdfgear.com/)**: Explore PDF editing, annotation, conversion, page organization, and document management tools for desktop and other supported platforms.
 - **🛠️ [PDF24 Tools](https://tools.pdf24.org/en/all-tools)**: Access a large collection of free PDF utilities, including merging, splitting, compression, OCR, page editing, and format conversion.
 - **🔄 [PDFsam Basic](https://pdfsam.org/)**: Free, open-source desktop software for merging, splitting, rotating, and extracting PDF pages without uploading documents to an online service.

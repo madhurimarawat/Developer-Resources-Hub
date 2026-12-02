@@ -1087,9 +1087,9 @@ GitHub Pages supports several Jekyll themes out of the box.
 
 ### 🔗 Project Link
 
-- [**📖 5 Awesome Kotlin Projects: People Even Write Games In Kotlin!**](https://tomaszs2.medium.com/5-awesome-kotlin-projects-people-even-write-games-in-kotlin-5c218211cf51): Article showcasing five interesting Kotlin projects, including game development and other practical applications.
+- [**📖 5 Awesome Kotlin Projects: People Even Write Games In Kotlin**](https://tomaszs2.medium.com/5-awesome-kotlin-projects-people-even-write-games-in-kotlin-5c218211cf51): Article showcasing five interesting Kotlin projects, including game development and other practical applications.
 - [**💻 10+ Best Open Source Projects Using Kotlin in 2026**](https://openalternative.co/stacks/kotlin): Collection of open-source projects built using Kotlin, offering inspiration and examples for exploring real-world Kotlin development.
-- [**📺 Simple Kotlin App | Android Studio | 2024**](https://www.youtube.com/watch?v=XLt_moCoauw): Tutorial for building a simple Kotlin Android app using Android Studio.
+- [**📺 Simple Kotlin App Android Studio 2024**](https://www.youtube.com/watch?v=XLt_moCoauw): Tutorial for building a simple Kotlin Android app using Android Studio.
 
 ---
 

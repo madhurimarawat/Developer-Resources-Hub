@@ -1455,101 +1455,22 @@ Make your text stand out with stylish fonts, Unicode designs, bold formatting, a
 
 ## 🔧 Extra Resources & Useful Tips
 
-### 1. 📧 Gmail: Remove Unwanted Email Suggestions
+A collection of practical everyday solutions, useful workarounds, productivity tips, and developer tricks to help simplify common tasks and solve small but frustrating problems.
 
-If you have emailed someone once and their address keeps appearing in suggestions, you can remove it by deleting the auto-saved contact:
+Explore the guides below to discover helpful tips and step-by-step solutions:
 
-1. Visit: https://contacts.google.com/other  
-2. This page shows all email addresses you’ve ever interacted with, so if you’ve forgotten someone’s email ID and want to find it again, this page can help.
-3. Find the unwanted contact and remove it.
+| Resource | Description |
+|---|---|
+| 📧 [Email & Account Management](Extra_Resources_Useful_Tips/Email_and_Account_Management.md) | Gmail contact suggestions, managing email accounts, and organizing personal, official, and professional communication. |
+| 🤝 [WhatsApp & Messaging Tips](Extra_Resources_Useful_Tips/WhatsApp_and_Messaging_Tips.md) | Useful messaging features, including using multiple WhatsApp accounts on one device. |
+| 📅 [LinkedIn & Professional Tips](Extra_Resources_Useful_Tips/LinkedIn_and_Professional_Tips.md) | Scheduling LinkedIn posts, maintaining a professional presence, and improving content engagement. |
+| 🔐 [Digital Organization & Security](Extra_Resources_Useful_Tips/Digital_Organization_and_Security.md) | Google Authenticator tips, account security, and digital, physical, and notebook organization resources. |
+| 💻 [Developer Tools & Workarounds](Extra_Resources_Useful_Tips/Developer_Tools_and_Workarounds.md) | Practical coding shortcuts, VS Code regex tricks, HTML tips, and other everyday development workarounds. |
 
-📌 This is especially useful when the email no longer exists or you can’t find it in Gmail.
-
-### 2. 🤝 WhatsApp: Use Two Numbers in One App
-
-If you have **two phone numbers** and want to use both in WhatsApp on the same phone:
-
-1. Open **WhatsApp** and go to **Settings** (three-dot menu).
-2. Tap the **down arrow** next to your name.
-3. Select **Add account**.
-4. Agree to the terms and verify your **second number**  
-   (requires a separate SIM or eSIM).
-5. You can switch between accounts anytime from **Settings**.
-
-### 3. 📩 Email ID: Smart Email Organization
-
-It’s always a good practice to maintain **three separate email IDs** for better organization:
-
-1. **Official Email**  
-   - For government, college, school, and important documents.
-
-2. **Work / Job Email**  
-   - Dedicated email and phone number for jobs, internships, and professional communication.  
-   - You can link this number to WhatsApp using the method above.
-
-3. **Personal Email**  
-   - For social media, shopping sites, and general web services.
-
-✅ This separation helps with **clarity, security, and better digital organization**.
-
-### 4. 📅 LinkedIn Schedule Post: Stay Active Even When Busy
-
-If you are very busy but still want to maintain an **active professional presence**, the **[LinkedIn scheduled post feature](https://www.linkedin.com/feed/?shareActive=true&view=management)** can be a lifesaver.
-
-1. **Use Scheduled Posts**
-
-   * You can schedule posts in advance for **3 weeks or even a full month**.
-   * This helps you stay consistent even when you don’t have time to post regularly.
-
-   **How to schedule a post on LinkedIn:**
-
-   * Click on **“Start a post” / “New post.”**
-   * Write your post or choose **Article / Media / Poll** (whatever you want to publish).
-   * Click the **clock icon (Schedule)** at the bottom.
-   * Select the **date and time**, then confirm to schedule the post.
-
-   **To see all your scheduled posts:**
-
-   * Go to the **Scheduled Post Management page**:
-     [https://www.linkedin.com/feed/?shareActive=true&view=management](https://www.linkedin.com/feed/?shareActive=true&view=management)
-
-2. **Best Days for Professional Engagement**
-
-   * **Tuesday and Wednesday** usually get the **highest engagement for professional posts**.
-   * Ideal posting time: **around 11:00 AM** for better visibility.
-
-3. **Best Timing for Personal Posts**
-
-   * Personal or casual posts often perform well on **Sunday**.
-   * Ideal time: **12:00 PM - 1:00 PM**.
-
-4. **Make Posts More Engaging**
-
-   * Use **GIFs or simple images** to make posts **more eye-catching and engaging**.
-
-✅ Scheduling posts helps you **stay visible, consistent, and professional online** without needing to post every day.
-
-### 5. 🔓 Google Authenticator
+💡 **Have a useful tip or workaround to share?**
 
 > [!NOTE]
-> If you struggle to remember passwords or SMS codes don’t arrive (especially for apps like GitHub), it’s better to use an authenticator app. Since it works locally on your device, it’s reliable and usually works smoothly 👍
-
-Also, if you delete your account, it will **not be removed automatically** from the authenticator app. You’ll need to delete it manually:
-
-* On Android: swipe left to delete and right to edit
-* Or long-press the entry / use the three dots menu to remove it
-
-For GitHub, using an authenticator app is one of the most recommended and secure options.
-
-### 6. 📁 Digital & Physical Organization Resources
-
-If you want to organize your documents, folders, or notes efficiently, explore these guides:
-
-1. Visit: [Digital Document Organization](https://github.com/madhurimarawat/Essential-Templates-Kit/tree/main/Digital_Document_Organization)  
-2. For physical document organization: [Document Organization](https://github.com/madhurimarawat/Essential-Templates-Kit/tree/main/Document_Organization)  
-3. For notebook organization: [Notebook Organization](https://github.com/madhurimarawat/Essential-Templates-Kit/tree/main/Notebook_Organization)  
-
-📌 These resources help you build a clean, consistent, and easy-to-maintain system.
+> Contributions are welcome! Feel free to [open an issue](https://github.com/madhurimarawat/Developer-Resources-Hub/issues) or [submit a pull request](https://github.com/madhurimarawat/Developer-Resources-Hub/pulls) to help others discover useful solutions.
 
 ---
 

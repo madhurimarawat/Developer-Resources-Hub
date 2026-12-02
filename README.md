@@ -1060,20 +1060,20 @@ exclude:
 
 GitHub Pages supports several Jekyll themes out of the box.
 
-| Theme        | GitHub Repository | Live Demo | Theme Code |
-| ------------ | ----------------- | --------- | ---------- |
-| Architect    | [Repository](https://github.com/pages-themes/architect) | [Demo](https://pages-themes.github.io/architect/) | `theme: jekyll-theme-architect` |
-| Cayman      | [Repository](https://github.com/pages-themes/cayman) | [Demo](https://pages-themes.github.io/cayman/) | `theme: jekyll-theme-cayman` |
-| Dinky       | [Repository](https://github.com/pages-themes/dinky) | [Demo](https://pages-themes.github.io/dinky/) | `theme: jekyll-theme-dinky` |
-| Hacker      | [Repository](https://github.com/pages-themes/hacker) | [Demo](https://pages-themes.github.io/hacker/) | `theme: jekyll-theme-hacker` |
-| Leap Day    | [Repository](https://github.com/pages-themes/leap-day) | [Demo](https://pages-themes.github.io/leap-day/) | `theme: jekyll-theme-leap-day` |
-| Merlot      | [Repository](https://github.com/pages-themes/merlot) | [Demo](https://pages-themes.github.io/merlot/) | `theme: jekyll-theme-merlot` |
-| Midnight    | [Repository](https://github.com/pages-themes/midnight) | [Demo](https://pages-themes.github.io/midnight/) | `theme: jekyll-theme-midnight` |
-| Minima      | [Repository](https://github.com/jekyll/minima) | [Demo](https://jekyll.github.io/minima/) | `theme: minima` |
-| Minimal     | [Repository](https://github.com/pages-themes/minimal) | [Demo](https://pages-themes.github.io/minimal/) | `theme: jekyll-theme-minimal` |
-| Modernist   | [Repository](https://github.com/pages-themes/modernist) | [Demo](https://pages-themes.github.io/modernist/) | `theme: jekyll-theme-modernist` |
-| Slate       | [Repository](https://github.com/pages-themes/slate) | [Demo](https://pages-themes.github.io/slate/) | `theme: jekyll-theme-slate` |
-| Tactile     | [Repository](https://github.com/pages-themes/tactile) | [Demo](https://pages-themes.github.io/tactile/) | `theme: jekyll-theme-tactile` |
+| Theme        | GitHub Repository                                          | Live Demo                                            | Theme Code                         |
+| ------------ | ---------------------------------------------------------- | ---------------------------------------------------- | ---------------------------------- |
+| Architect    | [Repository](https://github.com/pages-themes/architect)    | [Demo](https://pages-themes.github.io/architect/)    | `theme: jekyll-theme-architect`    |
+| Cayman       | [Repository](https://github.com/pages-themes/cayman)       | [Demo](https://pages-themes.github.io/cayman/)       | `theme: jekyll-theme-cayman`       |
+| Dinky        | [Repository](https://github.com/pages-themes/dinky)        | [Demo](https://pages-themes.github.io/dinky/)        | `theme: jekyll-theme-dinky`        |
+| Hacker       | [Repository](https://github.com/pages-themes/hacker)       | [Demo](https://pages-themes.github.io/hacker/)       | `theme: jekyll-theme-hacker`       |
+| Leap Day     | [Repository](https://github.com/pages-themes/leap-day)     | [Demo](https://pages-themes.github.io/leap-day/)     | `theme: jekyll-theme-leap-day`     |
+| Merlot       | [Repository](https://github.com/pages-themes/merlot)       | [Demo](https://pages-themes.github.io/merlot/)       | `theme: jekyll-theme-merlot`       |
+| Midnight     | [Repository](https://github.com/pages-themes/midnight)     | [Demo](https://pages-themes.github.io/midnight/)     | `theme: jekyll-theme-midnight`     |
+| Minima       | [Repository](https://github.com/jekyll/minima)             | [Demo](https://jekyll.github.io/minima/)             | `theme: minima`                    |
+| Minimal      | [Repository](https://github.com/pages-themes/minimal)      | [Demo](https://pages-themes.github.io/minimal/)      | `theme: jekyll-theme-minimal`      |
+| Modernist    | [Repository](https://github.com/pages-themes/modernist)    | [Demo](https://pages-themes.github.io/modernist/)    | `theme: jekyll-theme-modernist`    |
+| Slate        | [Repository](https://github.com/pages-themes/slate)        | [Demo](https://pages-themes.github.io/slate/)        | `theme: jekyll-theme-slate`        |
+| Tactile      | [Repository](https://github.com/pages-themes/tactile)      | [Demo](https://pages-themes.github.io/tactile/)      | `theme: jekyll-theme-tactile`      |
 | Time Machine | [Repository](https://github.com/pages-themes/time-machine) | [Demo](https://pages-themes.github.io/time-machine/) | `theme: jekyll-theme-time-machine` |
 
 > [!NOTE]
@@ -1154,8 +1154,8 @@ GitHub Pages supports several Jekyll themes out of the box.
 
 Explore my personally organized GitHub Star Lists featuring useful repositories, open-source projects, developer tools, learning resources, and creative collections.
 
-| GitHub List                                                                                                                            | Description                                                                                                                                                       | Repositories |
-| -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| GitHub List                                                                                                    | Description                                                                                                                                                       | Repositories |
+| -------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
 | [📋 Cheatsheets Collection](https://github.com/stars/madhurimarawat/lists/cheatsheets-collection)               | A comprehensive set of cheatsheets covering key programming languages, tools, and frameworks.                                                                     | 5            |
 | [💻 CS Resources](https://github.com/stars/madhurimarawat/lists/cs-resources)                                   | A curated collection of resources covering core Computer Science subjects and tools.                                                                              | 13           |
 | [📊 Curated Datasets](https://github.com/stars/madhurimarawat/lists/curated-datasets)                           | Quality datasets for data science, analytics, and machine learning.                                                                                               | 5            |
@@ -1165,7 +1165,7 @@ Explore my personally organized GitHub Star Lists featuring useful repositories,
 | [📚 General Resources](https://github.com/stars/madhurimarawat/lists/general-resources)                         | Useful tools and assets, including emojis, taglines, illustrations, and templates for portfolios, READMEs, and projects.                                          | 9            |
 | [🔄 GitHub Utilities & Workflows](https://github.com/stars/madhurimarawat/lists/github-utilities-workflows)     | Discover helpful tools, utilities, and GitHub Action workflows that streamline GitHub usage, boost developer productivity, and automate your development process. | 5            |
 | [👤 GitHub Profile Tools](https://github.com/stars/madhurimarawat/lists/octocat-github-profile-tools)           | Tools to generate and optimize GitHub profiles for better visibility and a polished presence.                                                                     | 14           |
-| [⚡ GPU Computing Stack](https://github.com/stars/madhurimarawat/lists/gpu-computing-stack)                      | A curated list of tools, frameworks, and libraries for GPU-based computing. Includes resources on CUDA and other acceleration technologies.                       | 1            |
+| [⚡ GPU Computing Stack](https://github.com/stars/madhurimarawat/lists/gpu-computing-stack)                     | A curated list of tools, frameworks, and libraries for GPU-based computing. Includes resources on CUDA and other acceleration technologies.                       | 1            |
 | [🧠 Machine Learning Resources](https://github.com/stars/madhurimarawat/lists/machine-learning-resources)       | A carefully curated collection of tutorials, libraries, and tools for machine learning and deep learning.                                                         | 5            |
 | [🤖 LLM (Large Language Models)](https://github.com/stars/madhurimarawat/lists/llm-large-language-models)       | Explore large language models where AI and language understanding combine to power smart text generation and communication tools.                                 | 16           |
 | [🌟 My Projects](https://github.com/stars/madhurimarawat/lists/my-projects)                                     | A collection of my projects highlighting creativity, skills, and practical solutions to real-world challenges.                                                    | 17           |
@@ -1173,8 +1173,8 @@ Explore my personally organized GitHub Star Lists featuring useful repositories,
 | [🎯 Placement Materials](https://github.com/stars/madhurimarawat/lists/placement-materials)                     | Curated resources for placement prep, including DSA, soft skills, and more.                                                                                       | 8            |
 | [👤 Portfolio Ideas](https://github.com/stars/madhurimarawat/lists/portfolio-ideas)                             | A curated collection of impressive portfolio examples to inspire and guide your own projects.                                                                     | 6            |
 | [📝 Resume Tools](https://github.com/stars/madhurimarawat/lists/resume-tools)                                   | Tools to create and improve resumes with smart formatting, design improvements, and useful resources for a polished professional story.                           | 2            |
-| [🛠️ Simple File Converters](https://github.com/stars/madhurimarawat/lists/simple-file-converters)              | Handy tools to convert Markdown and HTML files to PDFs and make your workflow smoother.                                                                           | 3            |
-| [🏗️ System Design Resources](https://github.com/stars/madhurimarawat/lists/system-design-resources)            | A carefully curated set of resources to help you master system design concepts and best practices.                                                                | 3            |
+| [🛠️ Simple File Converters](https://github.com/stars/madhurimarawat/lists/simple-file-converters)               | Handy tools to convert Markdown and HTML files to PDFs and make your workflow smoother.                                                                           | 3            |
+| [🏗️ System Design Resources](https://github.com/stars/madhurimarawat/lists/system-design-resources)             | A carefully curated set of resources to help you master system design concepts and best practices.                                                                | 3            |
 | [🌐 Web Development](https://github.com/stars/madhurimarawat/lists/web-development)                             | A curated collection of projects and resources for modern web development.                                                                                        | 10           |
 
 **Explore all my [GitHub Star Lists](https://github.com/madhurimarawat?tab=stars)** for more collections and discoveries.
@@ -1183,18 +1183,18 @@ Explore my personally organized GitHub Star Lists featuring useful repositories,
 
 ---
 
- <a id="recommended-apps"></a>
+<a id="recommended-apps"></a>
 ## 📱 Notes and To-do Lists
 
-- **🗃️ [Anki Flashcards: Android](https://play.google.com/store/apps/details?id=com.ichi2.anki\&utm_source=chatgpt.com) | [iOS](https://apps.apple.com/app/ankimobile-flashcards/id373493387)**: A powerful, spaced-repetition flashcard app ideal for long-term learning and memory retention.
-- **🗒️ [EasyNotes - Notes & Reminders: Android](https://bit.ly/EasyNotesApp) | [iOS](https://bit.ly/EasyNotesiOSApp)**: Colorful notepad for text and photo notes.
-- **🐱 [Meow To-do List (Android)](https://play.google.com/store/apps/details?id=com.glgjing.money.task.todo.list.meow\&utm_source=chatgpt.com)**: A fun and quirky task manager app.
-- **🧠 [Mind Notes - Smart Notepad (Android)](https://play.google.com/store/apps/details?id=mindnotes.note.notepad.notebook.memo.stickynotes\&referrer=utm_source=user_share\&utm_source=chatgpt.com)**: A visually appealing app for managing sticky notes and tasks.
-- **✅ [To-do List - Daily Planner: Android](https://play.google.com/store/apps/details?id=todolist.scheduleplanner.dailyplanner.todo.reminders\&referrer=utm_source=user_share\&utm_source=chatgpt.com) | [iOS](https://apps.apple.com/app/apple-store/id1640609657?pt=123351739\&ct=andrshare\&mt=8\&utm_source=chatgpt.com)**: A clean and simple task scheduler and planner for daily productivity.
+- **🗃️ [Anki Flashcards: Android](https://play.google.com/store/apps/details?id=com.ichi2.anki)** | **[iOS](https://apps.apple.com/app/ankimobile-flashcards/id373493387)**: A powerful, spaced-repetition flashcard app ideal for long-term learning and memory retention.
+- **🗒️ [EasyNotes - Notes & Reminders: Android](https://bit.ly/EasyNotesApp)** | **[iOS](https://bit.ly/EasyNotesiOSApp)**: Colorful notepad for text and photo notes.
+- **🐱 [Meow To-do List (Android)](https://play.google.com/store/apps/details?id=com.glgjing.money.task.todo.list.meow)**: A fun and quirky task manager app.
+- **🧠 [Mind Notes - Smart Notepad (Android)](https://play.google.com/store/apps/details?id=mindnotes.note.notepad.notebook.memo.stickynotes)**: A visually appealing app for managing sticky notes and tasks.
+- **✅ [To-do List - Daily Planner: Android](https://play.google.com/store/apps/details?id=todolist.scheduleplanner.dailyplanner.todo.reminders)** | **[iOS](https://apps.apple.com/app/apple-store/id1640609657?pt=123351739\&ct=andrshare\&mt=8)**: A clean and simple task scheduler and planner for daily productivity.
 
 ---
 
-<a id="open-source-alternatives">\</a>
+<a id="open-source-alternatives"></a>
 ## 🆓 Open Source Alternatives
 
 Discover free and open-source alternatives to popular paid software, SaaS platforms, and developer tools. Explore curated repositories and online directories to find cost-effective solutions across development, productivity, design, AI, infrastructure, and more.
@@ -1399,7 +1399,7 @@ Create clean, professional resumes quickly using these helpful tools and templat
 
 - **📄 [Microsoft Word](https://www.microsoft.com/microsoft-365/word)**: You can export the resume as a PDF from Overleaf and convert it into an editable Word document if needed.
 
-- **📱 [Professional Resume Builder App](https://play.google.com/store/apps/details?id=com.hightech.professionalresumes&utm_source=chatgpt.com)**: A mobile app with a clean and sleek interface where you simply add your personal details, choose a template, and it automatically formats your resume.
+- **📱 [Professional Resume Builder App](https://play.google.com/store/apps/details?id=com.hightech.professionalresumes)**: A mobile app with a clean and sleek interface where you simply add your personal details, choose a template, and it automatically formats your resume.
 
 - **✅ [CheckATS](https://checkats.app/)**: Checks a resume for ATS formatting issues and missing keywords against a job description.
 
@@ -1459,13 +1459,13 @@ A collection of practical everyday solutions, useful workarounds, productivity t
 
 Explore the guides below to discover helpful tips and step-by-step solutions:
 
-| Resource | Description |
-|---|---|
-| 📧 [Email & Account Management](Extra_Resources_Useful_Tips/Email_and_Account_Management.md) | Gmail contact suggestions, managing email accounts, and organizing personal, official, and professional communication. |
-| 🤝 [WhatsApp & Messaging Tips](Extra_Resources_Useful_Tips/WhatsApp_and_Messaging_Tips.md) | Useful messaging features, including using multiple WhatsApp accounts on one device. |
-| 📅 [LinkedIn & Professional Tips](Extra_Resources_Useful_Tips/LinkedIn_and_Professional_Tips.md) | Scheduling LinkedIn posts, maintaining a professional presence, and improving content engagement. |
-| 🔐 [Digital Organization & Security](Extra_Resources_Useful_Tips/Digital_Organization_and_Security.md) | Google Authenticator tips, account security, and digital, physical, and notebook organization resources. |
-| 💻 [Developer Tools & Workarounds](Extra_Resources_Useful_Tips/Developer_Tools_and_Workarounds.md) | Practical coding shortcuts, VS Code regex tricks, HTML tips, and other everyday development workarounds. |
+| Resource                                                                                              | Description                                                                                                            |
+| ----------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| 📧 [Email & Account Management](Extra_Resources_Useful_Tips/Email_and_Account_Management.md)           | Gmail contact suggestions, managing email accounts, and organizing personal, official, and professional communication. |
+| 🤝 [WhatsApp & Messaging Tips](Extra_Resources_Useful_Tips/WhatsApp_and_Messaging_Tips.md)             | Useful messaging features, including using multiple WhatsApp accounts on one device.                                   |
+| 📅 [LinkedIn & Professional Tips](Extra_Resources_Useful_Tips/LinkedIn_and_Professional_Tips.md)       | Scheduling LinkedIn posts, maintaining a professional presence, and improving content engagement.                      |
+| 🔐 [Digital Organization & Security](Extra_Resources_Useful_Tips/Digital_Organization_and_Security.md) | Google Authenticator tips, account security, and digital, physical, and notebook organization resources.               |
+| 💻 [Developer Tools & Workarounds](Extra_Resources_Useful_Tips/Developer_Tools_and_Workarounds.md)     | Practical coding shortcuts, VS Code regex tricks, HTML tips, and other everyday development workarounds.               |
 
 💡 **Have a useful tip or workaround to share?**
 

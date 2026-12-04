@@ -584,6 +584,8 @@ Looking for APIs and useful resources for your next project? Explore curated dir
 - **🌊 [AquaScript](https://aquascript.xyz/)**: Create mock JSON APIs for development and testing. Useful when you need sample data or API responses without setting up a backend.
 - **🔗 [Free APIs - GitHub](https://free-apis.github.io/#/)**: A collection of free APIs that developers can explore and use while learning, building projects, or testing integrations.
 - **📖 [Free Developer Resources - GitHub](https://github.com/codu-code/free-developer-resources)**: A comprehensive collection of free resources for web developers, covering accessibility, APIs, blogs, books, courses, CSS, design, databases, developer tools, coding practice, and learning resources.
+- **🤖 [Free LLM API Hub - GitHub](https://github.com/pacocartones/free-llm-api-hub)**: An open dataset (MIT) of free-tier and trial-credit LLM API providers, each entry dated and sourced to the provider's docs, available as a no-auth JSON API, CSV and llms.txt.
+  - **🌐 [Free LLM API Hub Website](https://freellmapihub.com/)**: Browse and filter the providers on the project website.
 - **🔌 [Public API Lists](https://github.com/public-api-lists/public-api-lists)**: A curated collection of free public APIs across multiple categories, searchable and community-maintained, with a free JSON API.
   - **🌐 [Public API Lists Website](https://public-api-lists.github.io/public-api-lists/)**: Browse and search a categorized collection of free public APIs through an easy-to-use website.
 - **📚 [Public APIs - publicapis.dev](https://publicapis.dev/)**: Browse and search APIs across various categories to find services that fit your project requirements.

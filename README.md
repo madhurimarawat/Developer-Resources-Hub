@@ -630,6 +630,7 @@ Explore structured learning paths, interactive roadmaps, and curated guides to h
 ### 💻 Developer Tools
 
 - **🧪 [agent-qa](https://vostride.com/)**: Run natural-language web and mobile tests through CLI or MCP, with memidex persistent memory, validated self-improvement, and reviewable run evidence.
+- **💱 [AllRatesToday Open API](https://allratestoday.com/open-api/)**: Fetch daily ECB reference exchange rates for about 30 currencies as JSON, with no key and CORS enabled, so it can be called straight from a front-end project. Pages that show the rates publicly need a credit link.
 - **🔍 [BestJSON JSON Diff](https://bestjson.com/json-diff)**: Compare JSON API responses and inspect added, removed, or changed values by path, with positional, unordered, and record-ID array comparison modes.
 - **📸 [CurlShot](https://curlshot.com/)**: Screenshot API and online tool that turns a URL, HTML, or Markdown into an image, PDF, or scrolling video, with [docs](https://curlshot.com/docs) and a hosted MCP server. Free plan: 50 screenshots a month, no card.
 - **📊 [Datacircle API](https://api.datacircle.dev/v1)**: Find the best GTM APIs. Compare benchmarks and explore results at [datacircle.dev](https://datacircle.dev).

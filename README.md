@@ -593,6 +593,7 @@ Looking for APIs and useful resources for your next project? Explore curated dir
 
 Boost your productivity with ready-to-use command references:
 
+- **📖 [Chrome Secret Menus - GitHub](https://github.com/sparkyrider/chrome-secret-menus)**: Guide to Chrome's hidden chrome:// pages and which ones help with debugging.
 - **📚 [Devhints - Developer Cheatsheets](https://devhints.io/)**: A broad collection of concise cheat sheets for programming languages, frameworks, command-line tools, JavaScript, React, Docker, Bash, and more.
 - **:octocat: [Git Cheat Sheet - GitHub Docs](https://docs.github.com/en/get-started/git-basics/git-cheatsheet)**: A handy reference for everyday Git commands, including commits, branches, remotes, staging, and managing changes.
 - **🐧 [Linux Commands Cheatsheet - Linuxize](https://linuxize.com/cheatsheet/linux-commands/)**: A practical reference for Linux terminal commands covering file management, permissions, searching, processes, networking, and archives.

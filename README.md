@@ -621,11 +621,12 @@ Explore structured learning paths, interactive roadmaps, and curated guides to h
 1. **📚 [Beginner's Guide to Projects & Development](https://gist.github.com/madhurimarawat/7a1c391a2959dff89997709e09516698)**: A practical guide to getting started with projects, organizing your work, showcasing your projects, and building your GitHub and LinkedIn presence.
 2. **👨‍💻 [CodeChef - All Roadmaps](https://www.codechef.com/roadmaps)**: Explore programming and computer science roadmaps designed to guide learners through important concepts and skills.
 3. **🐙 [Developer Roadmap - GitHub Repository](https://github.com/nilbuild/developer-roadmap)**: An open-source collection of interactive roadmaps, guides, and educational content designed to help developers grow their skills and careers.
-4. **🛣️ [Developer Roadmaps - Get Started](https://roadmap.sh/get-started)**: Discover structured learning paths and guidance to help you choose what to learn and how to begin your developer journey.
-5. **🗂️ [File Extensions - Interactive Guide](https://gist.github.com/madhurimarawat/f30f48d700a45f397b55f64adf841536)**: An interactive reference explaining file extensions across documents, spreadsheets, programming languages, notebooks, databases, media, archives, and more.
+4. **🧰 [Developer Toolkit A–Z](https://github.com/uniqueopensource/developerfieldbook)**: Compare free and paid developer tools and follow starter paths for web, Python, data, games, and deployment.
+5. **🛣️ [Developer Roadmaps - Get Started](https://roadmap.sh/get-started)**: Discover structured learning paths and guidance to help you choose what to learn and how to begin your developer journey.
+6. **🗂️ [File Extensions - Interactive Guide](https://gist.github.com/madhurimarawat/f30f48d700a45f397b55f64adf841536)**: An interactive reference explaining file extensions across documents, spreadsheets, programming languages, notebooks, databases, media, archives, and more.
    - **📄 [File Extensions - PDF Guide](https://media.licdn.com/dms/document/media/v2/D4D1FAQH7XZW9PUxSCw/feedshare-document-url-metadata-scrapper-pdf/B4DZTl7zDIHAA0-/0/1739024477966?e=1796194800&v=beta&t=ZPnjBMD2qyc2gHtw4kMRfR8D5NmqVKW7jidOTA_8g14)**: Access the downloadable PDF reference covering different file extensions.
-6. **🐍 [Python for Data Science - Beginner's Roadmap](https://gist.github.com/madhurimarawat/bf23bb231f0214eb00cdd6884bb6ba31)**: A beginner-friendly learning path covering Python fundamentals, environment setup, Jupyter Notebook, data cleaning, visualization, datasets, and Streamlit deployment.
-7. **🌐 [roadmap.sh - Developer Roadmaps](https://roadmap.sh/)**: Explore interactive roadmaps, guides, and learning resources covering frontend, backend, DevOps, AI, computer science, and many other development fields.
+7. **🐍 [Python for Data Science - Beginner's Roadmap](https://gist.github.com/madhurimarawat/bf23bb231f0214eb00cdd6884bb6ba31)**: A beginner-friendly learning path covering Python fundamentals, environment setup, Jupyter Notebook, data cleaning, visualization, datasets, and Streamlit deployment.
+8. **🌐 [roadmap.sh - Developer Roadmaps](https://roadmap.sh/)**: Explore interactive roadmaps, guides, and learning resources covering frontend, backend, DevOps, AI, computer science, and many other development fields.
 
 ### 💻 Developer Tools
 

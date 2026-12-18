@@ -725,6 +725,8 @@ Choosing between two technologies can be tricky, especially when they offer simi
 
 ### 🎨 Frontend
 
+- **[Gelatin UI](https://gelatinui.com/)**: React components and blocks with live previews, individual shadcn installs and free and Pro items.
+
 - **[📘 JavaScript Algorithms GitHub Repo](https://github.com/trekhleb/javascript-algorithms)**: Collection of JavaScript algorithms explained and implemented.
 
 - **💻 JavaScript Projects by CodeWithFaraz**

@@ -1407,6 +1407,8 @@ Create clean, professional resumes quickly using these helpful tools and templat
 
 ### 💼 Selling Projects & Digital Products
 
+- **🏁 [FinderLaunch](https://finderlaunch.com/)**: A launch platform and directory where makers publish a product page and get upvotes, comments, and a link to their site.
+  - Free launches go live 30 or more days after you submit; a one-time $4.99 option lets you pick any day.
 - **🛒 [Gumroad](https://gumroad.com/)**: A professional platform that empowers creators to monetize their knowledge and digital products, whether it's code, design assets, or eBooks.
   - Just start with what you know, share it with the world, and get paid. Simple and effective.
 - **🚀 [Product Hunt](https://www.producthunt.com/)**: A launch platform for makers to showcase their products and gain traction from a tech-savvy audience.

@@ -637,6 +637,7 @@ Explore structured learning paths, interactive roadmaps, and curated guides to h
 - **🌐 [easi.run](https://easi.run/)**: Self-hosted Chrome browser infrastructure for external AI agents via MCP or REST, with live browser viewing and human takeover for logins, 2FA, and approvals. Licensed under AGPL-3.0.
 - **🎬 [GetYouTubeTranscript API](https://getyoutubetranscript.com/docs)**: Fetch YouTube video transcripts as JSON or text with timestamps, and search videos and channels through REST or a hosted MCP server. Includes 100 free credits on sign-up.
 - **🔒 [NoCert](https://nocert.io/)**: Find TLS certificates on public services and internal networks, and get alerts before they expire.
+- **⛈️ [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/?shader=storm-cloud)**: Inspect the WGSL shaders that draw clouds and lightning. The viewer works without WebGPU. The live demo requires WebGPU and contains flashes.
 
 ### ⚙️ Dev Starter Kits
 

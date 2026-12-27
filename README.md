@@ -642,7 +642,9 @@ Explore structured learning paths, interactive roadmaps, and curated guides to h
 - **🌐 [easi.run](https://easi.run/)**: Self-hosted Chrome browser infrastructure for external AI agents via MCP or REST, with live browser viewing and human takeover for logins, 2FA, and approvals. Licensed under AGPL-3.0.
 - **🎬 [GetYouTubeTranscript API](https://getyoutubetranscript.com/docs)**: Fetch YouTube video transcripts as JSON or text with timestamps, and search videos and channels through REST or a hosted MCP server. Includes 100 free credits on sign-up.
 - **🩺 [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)**: Free, zero-auth OpenAPI 3.1 medical reference API and Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), paired with 5 installable `SKILL.md` skills, 16 browser-private clinical calculators, and a 15-language health directory (CC BY 4.0, informational/non-diagnostic).
+- **🌐 [IsDownNow](https://isdownnow.com/)**: Check website and online service availability in real time. Provides instant outage checks, HTTP status codes, and global downtime reports. Free to use without requiring an account.
 - **🔒 [NoCert](https://nocert.io/)**: Find TLS certificates on public services and internal networks, and get alerts before they expire.
+- **🔎 [Qilivo JSON Schema Validator](https://qilivo.com/en/structured-data/schema/)**: Validate JSON responses against JSON Schema (Draft-07) directly in your browser. Identifies validation errors with precise JSON paths, such as quoted quantities where numbers are expected. Supports local references, with validation performed entirely client-side.
 
 ### ⚙️ Dev Starter Kits
 
@@ -755,8 +757,9 @@ Choosing between two technologies can be tricky, especially when they offer simi
 
 #### ✨ CSS Resources
 
-- **[🎓 Learn CSS - Web.Dev Interactive Course](https://web.dev/learn/css/?gclid=CjwKCAiAhJWsBhAaEiwAmrNyq7diJcdiPFwCMteAeNW83eE98qwMiHF_zD80SZkdyznxHVX5fHs87hoCRUoQAvD_BwE)**: Learn CSS fundamentals and advanced concepts through interactive lessons and practical examples.
 - **[🎨 ArtDriveThru CSS Formatter Tool](https://artdrivethru.com/about)**: Online CSS beautifier and formatter for front-end developers.
+- **[🎓 Learn CSS - Web.Dev Interactive Course](https://web.dev/learn/css/?gclid=CjwKCAiAhJWsBhAaEiwAmrNyq7diJcdiPFwCMteAeNW83eE98qwMiHF_zD80SZkdyznxHVX5fHs87hoCRUoQAvD_BwE)**: Learn CSS fundamentals and advanced concepts through interactive lessons and practical examples.
+- **[🎨 Prism Responsive Design Exercise](https://thamaraiselvans2005.github.io/prism/#lang=ta&scale=200&width=232)**: Explore how text size and language affect button layouts in responsive design. Compare Tamil and English labels at different text sizes while keeping button dimensions fixed. Helps developers understand text wrapping, overflow, and localization challenges. Runs directly in the browser without signup or installation. [GitHub Repository](https://github.com/ThamaraiselvanS2005/prism) (MIT License).
 - **[🌈 ShowPro CSS Gradient Generator](https://showprosoftware.com/tools/css-gradient-generator)**: Create linear and radial CSS gradients, customize color stops and gradient angles, preview designs, and copy the generated CSS.
 
 <a id="books"></a>
@@ -890,6 +893,7 @@ No setup needed—just upload your file and convert:
 
 * 🌐 [Sejda HTML to PDF](https://www.sejda.com/html-to-pdf)
 * 🌐 [PDFCrowd](https://www.pdfcrowd.com/)
+* 📄 [PDFFields HTML to PDF](https://www.pdffields.com/html-to-pdf): Convert HTML markup and styled documents into clean PDF files directly in your browser. Runs entirely client-side with no uploads or trackers. The free tier requires no signup, while optional paid plans offer additional features such as batch ZIP exports.
 
 ---
 
@@ -1262,9 +1266,10 @@ Explore dedicated online platforms that help you discover, compare, and choose f
 
 Explore creative project ideas, practical development challenges, and portfolio inspiration for developers at every skill level. Discover beginner-friendly projects, software development concepts, UI/UX ideas, and opportunities to contribute to open-source projects.
 
-- **💡 [Creative Project Ideas & Inspiration - GitHub Gist](https://gist.github.com/madhurimarawat/98294b842b05aaae00c82ac9335f1b9e)**: A curated collection of unique, creative, and placement-worthy AI, ML, and Full Stack project ideas. Includes GitHub-linked projects and original concepts to inspire developers. Pick, build, customize, and contribute your own implementations.
-- **🔥 [200 Project Ideas from Beginner to Advanced - DEV Community](https://dev.to/kishansheth/200-project-ideas-from-beginner-to-advanced-with-open-source-contributions-3g6a)**: Explore 200 project ideas across different difficulty levels, including opportunities to gain practical experience and contribute to open-source projects.
 - **🎨 [12 Unique UI/UX Project Ideas - GUVI](https://www.guvi.in/blog/most-unique-ui-ux-project-ideas/)**: Find creative UI/UX design project ideas to improve your design skills and build an impressive portfolio.
+- **🔥 [200 Project Ideas from Beginner to Advanced - DEV Community](https://dev.to/kishansheth/200-project-ideas-from-beginner-to-advanced-with-open-source-contributions-3g6a)**: Explore 200 project ideas across different difficulty levels, including opportunities to gain practical experience and contribute to open-source projects.
+- **💡 [Creative Project Ideas & Inspiration - GitHub Gist](https://gist.github.com/madhurimarawat/98294b842b05aaae00c82ac9335f1b9e)**: A curated collection of unique, creative, and placement-worthy AI, ML, and Full Stack project ideas. Includes GitHub-linked projects and original concepts to inspire developers. Pick, build, customize, and contribute your own implementations.
+- **🎬 [GitSteam](https://gitsteam.51winwin.com/en/)**: Browse GitHub projects like Steam. Watch project demos, collect ideas for inspiration, and follow English or Chinese guides to explore original repositories and downloads. The free gallery requires no account. [GitSteam Repository](https://github.com/jordanxjason08-ironman/GitSteam)
 - **🌟 [Stand Out: Creative Portfolio Concepts for Developers - DEV Community](https://dev.to/madhurima_rawat/stand-out-creative-portfolio-concepts-for-developers-b6g)**: Explore creative portfolio concepts and presentation ideas to showcase your skills, projects, and developer identity.
 - **💻 [Top 50 Software Development Project Ideas - GeeksforGeeks](https://www.geeksforgeeks.org/software-engineering/top-software-development-project-ideas/)**: Discover beginner-friendly software development project ideas to practice programming and strengthen your problem-solving skills.
 
@@ -1448,6 +1453,7 @@ Make your text stand out with stylish fonts, Unicode designs, bold formatting, a
 #### 🎨 Image Tools
 
 - **🧼 [Remove.bg - Background Remover](https://www.remove.bg/upload)**: Remove image backgrounds instantly using AI.
+- **🖼️ [ThumbGlance - Pixelate an Image](https://thumbglance.com/pixelate-image)**: Convert JPG and PNG images into pixelated artwork by choosing the number of columns. Includes a numbered color grid for manually recreating sprites and supports full-size PNG export. Works entirely in the browser without requiring an account.
 
 #### 🖋️ Signature Tools
 

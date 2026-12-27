@@ -340,6 +340,7 @@ It also covers all the little-to-big annoyances you might face, like not being a
 
 - **[🎨 Bing Image Creator](https://www.bing.com/create)**: Generate AI images from text prompts using DALL·E.
 - **[🧠 Midjourney](https://midjourney.com/)**: Advanced AI art generation via Discord-based workflow.
+- **[🎬 SpokesX](https://www.spokesx.com/)**: AI spokesperson video creation and marketing workspace with brand workspaces, reusable AI actors, dual-mode video generation, pre-publish review, and [9 free browser video planning tools](https://www.spokesx.com/tools).
 
 ---
 

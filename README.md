@@ -1386,6 +1386,7 @@ Convert, scan, edit, organize, and manage PDFs with these handy tools:
 - **📑 [Adobe Acrobat Online](https://www.adobe.com/acrobat/online.html)**: Convert PDFs to and from other formats, compress files, organize pages, and fill or sign documents.
 - **📷 [Adobe Scan Play Store App](https://adobescan.app.link/LYfBUdFMlY)**: Scan documents and convert them into clean, shareable PDFs easily.
 - **🔗 [iLovePDF](https://www.ilovepdf.com/)**: Merge, split, compress, convert, rotate, and protect PDF files with a broad collection of online tools.
+- **🏰 [PDF Bastion](https://pdfbastion.com/)**: Merge, split, compress, sign, redact, and compare PDFs in the browser without uploading them. No account is needed, and the open-source TypeScript library behind it is available on npm.
 - **📄 [PDF Fan](https://pdf.fan/)**: Merge and split PDFs, insert or reorder pages, compress files, and convert documents. The page organizer runs in the browser.
 - **📄 [PDF TrimBox and BleedBox Checker](https://kit.chcbz.net/tools/pdf-production-box-audit/)**: Read the declared trim and bleed boxes of a selected PDF page and compare its bleed on each edge with a printer's minimum, without uploading the file.
 - **📚 [PDFgear](https://www.pdfgear.com/)**: Explore PDF editing, annotation, conversion, page organization, and document management tools for desktop and other supported platforms.

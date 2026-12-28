@@ -581,6 +581,7 @@ Discover useful developer utilities, productivity tools, starter kits, learning 
 
 Looking for APIs and useful resources for your next project? Explore curated directories of free and public APIs, developer tools, learning materials, and mock API services. These collections can help you discover resources, experiment with integrations, and accelerate development.
 
+- **🔎 [Agent Parts](https://agentparts.dev/data/)**: Search AI developer tools through a free JSON API. Find MCP servers that support both OAuth and a read-only mode on the same connection, then check the linked setup guides.
 - **🌐 [AI i18n - GitHub](https://github.com/xnx3/translate)**: An AI-powered internationalization (i18n) solution that enables automatic HTML translation with just two lines of JavaScript. No page modifications, language configuration files, or API keys required. SEO-friendly and easy to integrate.
 - **🌊 [AquaScript](https://aquascript.xyz/)**: Create mock JSON APIs for development and testing. Useful when you need sample data or API responses without setting up a backend.
 - **🔗 [Free APIs - GitHub](https://free-apis.github.io/#/)**: A collection of free APIs that developers can explore and use while learning, building projects, or testing integrations.

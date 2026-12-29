@@ -1392,6 +1392,7 @@ Convert, scan, edit, organize, and manage PDFs with these handy tools:
 
 - **📑 [Adobe Acrobat Online](https://www.adobe.com/acrobat/online.html)**: Convert PDFs to and from other formats, compress files, organize pages, and fill or sign documents.
 - **📷 [Adobe Scan Play Store App](https://adobescan.app.link/LYfBUdFMlY)**: Scan documents and convert them into clean, shareable PDFs easily.
+- **✍️ [Bunny Sign PDF](https://sign.bunnypdf.com/sign-pdf/)**: Add a handwritten signature or text to a selected PDF page locally and download the annotated copy.
 - **🔗 [iLovePDF](https://www.ilovepdf.com/)**: Merge, split, compress, convert, rotate, and protect PDF files with a broad collection of online tools.
 - **🏰 [PDF Bastion](https://pdfbastion.com/)**: Merge, split, compress, sign, redact, and compare PDFs in the browser without uploading them. No account is needed, and the open-source TypeScript library behind it is available on npm.
 - **📄 [PDF Fan](https://pdf.fan/)**: Merge and split PDFs, insert or reorder pages, compress files, and convert documents. The page organizer runs in the browser.
@@ -1454,6 +1455,7 @@ Make your text stand out with stylish fonts, Unicode designs, bold formatting, a
 
 #### 🎨 Image Tools
 
+- **🖼️ [Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/)**: Convert iPhone photos to JPEG in the browser and download a batch as a ZIP file.
 - **🧼 [Remove.bg - Background Remover](https://www.remove.bg/upload)**: Remove image backgrounds instantly using AI.
 - **🖼️ [ThumbGlance - Pixelate an Image](https://thumbglance.com/pixelate-image)**: Convert JPG and PNG images into pixelated artwork by choosing the number of columns. Includes a numbered color grid for manually recreating sprites and supports full-size PNG export. Works entirely in the browser without requiring an account.
 

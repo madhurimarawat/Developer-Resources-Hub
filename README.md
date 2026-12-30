@@ -1233,6 +1233,8 @@ Explore curated GitHub repositories documenting free, open-source, and free-tier
 
 Explore dedicated online platforms that help you discover, compare, and choose free and open-source alternatives to proprietary software, paid applications, and subscription-based services.
 
+- **📬 [Altworthy](https://altworthy.com/alternatives/gmail?open=1)**: Find open-source alternatives to Gmail and compare their owners, licenses and self-hosting options.
+
 - **🌟 [Open Alternative](https://openalternative.co/)**: Discover open-source alternatives to popular commercial applications and SaaS products through a curated online directory.
 
 - **🔍 [Open Source Alternative](https://opensourcealternative.to/)**: Explore open-source alternatives to proprietary software and discover tools across different categories.

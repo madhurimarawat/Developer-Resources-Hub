@@ -212,7 +212,7 @@ It also covers all the little-to-big annoyances you might face, like not being a
   <tr>
     <td align="center">
       <a href="#-my-curated-github-stars-collections">
-        <img src="https://www.iconpacks.net/icons/2/free-shining-star-icon-2776-thumb.png" width="45" height="45" alt="GitHub Stars">
+        <img src="https://static.vecteezy.com/system/resources/previews/036/181/652/original/ai-generated-cute-kawaii-star-clipart-kids-illustration-for-sticker-design-png.png" width="45" height="45" alt="GitHub Stars">
         <br>🌟 My GitHub Stars
       </a>
     </td>

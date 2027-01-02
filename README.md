@@ -1144,6 +1144,10 @@ GitHub Pages supports several Jekyll themes out of the box.
 
 - **[📄 LLM Introduction.pdf](LLM/LLM%20Introduction.pdf)**: Beginner-friendly overview of LLM concepts and tools.
 
+### 🛠️ Tools
+
+- **🧠 [Document Grounding Case Set - NeoMundi](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/cohere-document-grounding)**: A practical LLM document-grounding exercise for testing citation accuracy and evidence validation. Useful for exploring RAG and document QA evaluation.
+
 ---
 
 <a id="markdown-guides-and-references"></a>
@@ -1478,6 +1482,7 @@ Make your text stand out with stylish fonts, Unicode designs, bold formatting, a
 #### 🎬 Video Tools
 
 - **🎞️ [AllCut - All-in-One Video Editor](https://play.google.com/store/apps/details?id=allcut.allinone.videoeditor)**: Edit videos, apply effects, cut, merge, and more, all from one app.
+- **🎬 [ExactGIF](https://exactgif.com/)**: A browser-based tool to convert screen recordings into optimized GIFs for READMEs and bug reports, with control over file size and output quality.
 - **📹 [Video Compressor & Editor](https://play.google.com/store/apps/details?id=com.videoeditor.reducesizevideo.videocompressor)**: Compress video size without losing quality and edit videos on the go.
 
 ---

@@ -750,6 +750,8 @@ Choosing between two technologies can be tricky, especially when they offer simi
   - [WhatsApp Web UI Clone](https://www.codewithfaraz.com/content/114/create-a-whatsapp-web-interface-clone-using-html-and-css)
   - [Who’s That Pokémon JS Game - Dev.to](https://dev.to/codingcss/whos-that-pokemon-javascript-project-45m5)
 
+- **[Magic UI](https://magicui.design/)**: Copy animated React components into a Tailwind CSS project and customize the source.
+
 - **❓ Frontend Trivia**
 
   🗂️ Questions sourced from [`Full Stack Development/Frontend/Questions.txt`](Full%20Stack%20Development/Frontend/Questions.txt)
